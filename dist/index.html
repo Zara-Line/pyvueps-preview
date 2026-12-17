@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/1F9C7.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PyVuePS</title>
+    <script>
+      try {
+        const stored = localStorage.getItem('photo-editor-theme');
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const dark = stored === 'dark' || (stored !== 'light' && systemDark);
+        if (dark) document.documentElement.classList.add('app-dark');
+      } catch {
+        // Theme initialization is best-effort before the app loads.
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-BqefGxY3.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/primevue-D878qANH.js">
+    <link rel="modulepreload" crossorigin href="/assets/fabric-fZZGCqEd.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-B4GezIT6.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
